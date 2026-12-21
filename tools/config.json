@@ -1,0 +1,33 @@
+{
+ "n": 3450,
+ "name": "Succulents & Cacti Bed Planner",
+ "function": "plans how many succulent pots fit a bed from length, width, spacing and a reserve margin",
+ "palette": "#2dd4bf",
+ "layout": "split",
+ "port": 34500,
+ "defaults": [
+  4.0,
+  1.2,
+  15.0,
+  5.0
+ ],
+ "result": [
+  213.33,
+  4.8,
+  202.67,
+  15.0
+ ],
+ "inputs": [
+  "Bed length (m)",
+  "Bed width (m)",
+  "Spacing (cm)",
+  "Reserve margin (%)"
+ ],
+ "outputs": [
+  "Plants that fit",
+  "Bed area (m2)",
+  "Plants after reserve",
+  "Effective spacing (cm)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"48\" y=\"22\" width=\"24\" height=\"82\" rx=\"12\" fill=\"#2dd4bf\"/><path d=\"M48 56 H32 V38 M72 66 H88 V46\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"11\" stroke-linecap=\"round\"/></svg>"
+}
