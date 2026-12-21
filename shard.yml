@@ -1,0 +1,10 @@
+name: ara3450
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Succulents & Cacti Bed Planner — plans how many succulent pots fit a bed from length, width, spacing and a reserve margin (ARA 3450, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3450:
+    main: src/main.cr
